@@ -1,0 +1,134 @@
+/* Minimal, readable stylesheet (BEM-inspired) */
+. * {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+	color: #222;
+	background: #fafafa;
+}
+
+.container {
+	max-width: 1000px;
+	margin: 0 auto;
+	padding: 16px;
+}
+
+.header {
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	gap: 10px;
+	padding: 12px;
+	background: #fff;
+	border-bottom: 1px solid #eee;
+}
+
+.header__title {
+	margin: 0;
+	font-size: 18px;
+}
+
+.header__center {
+	width: 100%;
+}
+
+.search {
+	width: 100%;
+	padding: 8px 10px;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+}
+
+.header__link {
+	color: #444;
+	text-decoration: none;
+	margin-left: 8px;
+}
+
+.controls {
+	margin: 12px 0;
+}
+
+.controls__input {
+	padding: 6px 8px;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+}
+
+.grid {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.user-card {
+	display: flex;
+	flex-direction: row;
+	gap: 12px;
+	padding: 12px;
+	background: #fff;
+	border: 1px solid #eee;
+	border-radius: 8px;
+	align-items: center;
+}
+
+.user-card__img {
+	width: 64px;
+	height: 64px;
+	border-radius: 50%;
+	object-fit: cover;
+}
+
+.user-card__body {
+	flex: 1;
+}
+
+.user-card__name {
+	margin: 0 0 6px 0;
+	font-size: 15px;
+}
+
+.user-card__field {
+	margin: 2px 0;
+	font-size: 13px;
+	color: #444;
+}
+
+.user-card__actions {
+	margin-top: 6px;
+}
+
+.btn {
+	padding: 6px 10px;
+	border-radius: 6px;
+	background: #1976d2;
+	color: #fff;
+	border: none;
+	cursor: pointer;
+}
+
+.btn--danger {
+	background: #d32f2f;
+}
+
+.page p {
+	margin: 8px 0;
+}
+
+.error {
+	color: #c62828;
+}
+
+@media (max-width: 520px) {
+	.user-card {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.header {
+		padding: 10px;
+	}
+}
